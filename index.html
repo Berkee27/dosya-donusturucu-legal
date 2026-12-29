@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>PDF Editor &amp; File Converter — PIOVEO</title>
+<meta name="description" content="PDF Editor &amp; File Converter by PIOVEO: edit PDFs, convert documents, images and data files, run OCR and compress files. Files are processed on your device. / PDF düzenleyin, dosyaları dönüştürün; dosyalarınız cihazınızda işlenir.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#14171f;--muted:#5b6275;--brand:#1558d6;--brand-dark:#0e3f9c;--line:#e3e6ee;--soft:#eaf1ff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1218;--card:#171b24;--text:#eef0f6;--muted:#a3abbd;--brand:#6ea0ff;--brand-dark:#9bbcff;--line:#262c3a;--soft:#1b2540}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--brand)}a:hover{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--text)}
+.brand img{width:36px;height:36px;border-radius:9px}
+.lang{display:flex;gap:6px}
+.lang a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--text);font-size:.9rem;background:var(--card)}
+.lang a[aria-current="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center;padding:36px 0 28px}
+.hero h1{font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.15;margin:0 0 12px}
+.hero p.lead{font-size:1.1rem;color:var(--muted);margin:0 0 20px}
+.hero .logo{justify-self:center}
+.hero .logo img{width:min(240px,60vw);height:auto;border-radius:48px;box-shadow:0 18px 40px rgba(21,88,214,.25)}
+.badge{display:inline-block;background:var(--soft);color:var(--brand);padding:4px 12px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:12px;text-decoration:none;font-weight:600;border:1px solid var(--brand)}
+.btn.primary{background:var(--brand);color:#fff}.btn.primary:hover{background:var(--brand-dark);color:#fff}
+.btn.ghost{color:var(--brand);background:transparent}
+section.block{padding:26px 0}
+h2{font-size:1.5rem;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.96rem}
+.privacy-box{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:20px}
+.privacy-box ul{margin:8px 0 0;padding-left:20px}
+.soon{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:18px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:24px 0 40px;color:var(--muted);font-size:.93rem}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:10px}
+[lang]:not(html){display:none}
+body[data-lang="en"] [lang="en"],body[data-lang="tr"] [lang="tr"]{display:block}
+body[data-lang="en"] span[lang="en"],body[data-lang="tr"] span[lang="tr"]{display:inline}
+body[data-lang="en"] .lang a[data-l="en"],body[data-lang="tr"] .lang a[data-l="tr"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;text-align:left}.hero .logo{order:-1;justify-self:start}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-lang="en">
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="PDF Editor &amp; File Converter"><img src="assets/logo.png" alt="" width="36" height="36"><span>PDF Editor &amp; File Converter</span></a>
+    <nav class="lang" aria-label="Language / Dil">
+      <a href="#en" data-l="en" hreflang="en">English</a>
+      <a href="#tr" data-l="tr" hreflang="tr">Türkçe</a>
+    </nav>
+  </header>
+
+  <main>
+  <!-- ===================== ENGLISH ===================== -->
+  <div lang="en" id="en">
+    <section class="hero">
+      <div>
+        <span class="badge">by PIOVEO</span>
+        <h1>PDF Editor &amp; File Converter</h1>
+        <p class="lead">Edit PDFs, convert documents, images and data files, run OCR and compress files — all processed on your own device.</p>
+        <div class="btns">
+          <a class="btn primary" href="privacy.html#en">Privacy Policy</a>
+          <a class="btn ghost" href="delete-account.html">Delete your account</a>
+        </div>
+      </div>
+      <div class="logo"><img src="assets/logo.png" alt="PDF Editor &amp; File Converter app logo" width="240" height="240"></div>
+    </section>
+
+    <section class="block" aria-labelledby="f-en">
+      <h2 id="f-en">What the app does</h2>
+      <p class="sub">PDF Editor &amp; File Converter (shown on your device as “Dosya Dönüştürücü”) is a mobile toolbox for everyday document work.</p>
+      <div class="grid">
+        <article class="card"><h3>PDF editing</h3><p>Edit and annotate PDFs, organize, merge and split pages, add page numbers and clean document metadata.</p></article>
+        <article class="card"><h3>File conversion</h3><p>Convert between PDF, images, Word, Excel, PowerPoint, OpenDocument, EPUB and common data formats such as CSV, JSON and XML.</p></article>
+        <article class="card"><h3>OCR</h3><p>Recognize text in scanned pages and photos so you can search, copy and reuse it.</p></article>
+        <article class="card"><h3>Compression &amp; batch tools</h3><p>Reduce file sizes and process many files in one go, with ZIP packaging of results.</p></article>
+        <article class="card"><h3>Spreadsheet &amp; document tools</h3><p>View and edit spreadsheets and documents, compare files and inspect file integrity.</p></article>
+        <article class="card"><h3>9 languages</h3><p>Arabic (right-to-left), German, English, Spanish, French, Italian, Portuguese (Brazil), Russian and Turkish.</p></article>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="p-en">
+      <h2 id="p-en">Privacy by design</h2>
+      <div class="privacy-box">
+        <ul>
+          <li><strong>Your files are processed on your device.</strong> File conversion, editing, OCR and compression do not upload your files to our servers.</li>
+          <li>No advertising, no analytics or crash-reporting SDKs and no cross-app tracking.</li>
+          <li>Sign-in is optional and used for Premium: Google or Apple sign-in. See the <a href="privacy.html#en">Privacy Policy</a> for details.</li>
+          <li>You can delete your account in the app (Settings → Account → Delete Account) or on the <a href="delete-account.html">account deletion page</a>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="g-en">
+      <h2 id="g-en">Sign-in &amp; Google user data</h2>
+      <p>If you choose to sign in with Google, the app receives your basic Google account information (such as your email address) only to create and secure your account and to manage your Premium access. We do not sell this data, use it for advertising, or share it with third parties other than the service providers needed to run sign-in and purchases. Details are in the <a href="privacy.html#en">Privacy Policy</a>.</p>
+    </section>
+
+    <section class="block" aria-labelledby="d-en">
+      <h2 id="d-en">Availability</h2>
+      <div class="soon">The app is being prepared for release on the Apple App Store and Google Play. Store links will be added here once the app is published.</div>
+    </section>
+
+    <section class="block" aria-labelledby="c-en">
+      <h2 id="c-en">Contact &amp; support</h2>
+      <p>Developer: <strong>Berke Kılçık</strong> · Brand: <strong>PIOVEO</strong><br>Support: <a href="mailto:berkekilcik277@gmail.com">berkekilcik277@gmail.com</a></p>
+    </section>
+  </div>
+
+  <!-- ===================== TÜRKÇE ===================== -->
+  <div lang="tr" id="tr">
+    <section class="hero">
+      <div>
+        <span class="badge">PIOVEO tarafından</span>
+        <h1>PDF Editor &amp; File Converter</h1>
+        <p class="lead">PDF düzenleyin, belge, görsel ve veri dosyalarını dönüştürün, OCR yapın ve dosyaları sıkıştırın — her şey kendi cihazınızda işlenir.</p>
+        <div class="btns">
+          <a class="btn primary" href="privacy.html#tr">Gizlilik Politikası</a>
+          <a class="btn ghost" href="delete-account.html">Hesabınızı silin</a>
+        </div>
+      </div>
+      <div class="logo"><img src="assets/logo.png" alt="PDF Editor &amp; File Converter uygulama logosu" width="240" height="240"></div>
+    </section>
+
+    <section class="block" aria-labelledby="f-tr">
+      <h2 id="f-tr">Uygulama ne yapar?</h2>
+      <p class="sub">PDF Editor &amp; File Converter (cihazınızda “Dosya Dönüştürücü” adıyla görünür), günlük belge işleri için bir mobil araç kutusudur.</p>
+      <div class="grid">
+        <article class="card"><h3>PDF düzenleme</h3><p>PDF’leri düzenleyin ve not ekleyin; sayfaları düzenleyin, birleştirin, bölün, sayfa numarası ekleyin ve belge üst verisini temizleyin.</p></article>
+        <article class="card"><h3>Dosya dönüştürme</h3><p>PDF, görsel, Word, Excel, PowerPoint, OpenDocument, EPUB ile CSV, JSON ve XML gibi yaygın veri biçimleri arasında dönüştürün.</p></article>
+        <article class="card"><h3>OCR</h3><p>Taranmış sayfalardaki ve fotoğraflardaki metni tanıyıp arayın, kopyalayın ve yeniden kullanın.</p></article>
+        <article class="card"><h3>Sıkıştırma ve toplu işlemler</h3><p>Dosya boyutlarını küçültün, çok sayıda dosyayı tek seferde işleyin ve sonuçları ZIP olarak paketleyin.</p></article>
+        <article class="card"><h3>Tablo ve belge araçları</h3><p>Tabloları ve belgeleri görüntüleyip düzenleyin, dosyaları karşılaştırın ve dosya bütünlüğünü inceleyin.</p></article>
+        <article class="card"><h3>9 dil</h3><p>Arapça (sağdan sola), Almanca, İngilizce, İspanyolca, Fransızca, İtalyanca, Portekizce (Brezilya), Rusça ve Türkçe.</p></article>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="p-tr">
+      <h2 id="p-tr">Tasarımdan gelen gizlilik</h2>
+      <div class="privacy-box">
+        <ul>
+          <li><strong>Dosyalarınız cihazınızda işlenir.</strong> Dönüştürme, düzenleme, OCR ve sıkıştırma sırasında dosyalarınız sunucularımıza yüklenmez.</li>
+          <li>Reklam yok; analiz veya çökme raporlama SDK’sı yok; uygulamalar arası takip yok.</li>
+          <li>Giriş isteğe bağlıdır ve Premium için kullanılır: Google veya Apple ile giriş. Ayrıntılar için <a href="privacy.html#tr">Gizlilik Politikası</a>.</li>
+          <li>Hesabınızı uygulamadan (Ayarlar → Hesap → Hesabı Sil) veya <a href="delete-account.html">hesap silme sayfasından</a> silebilirsiniz.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="g-tr">
+      <h2 id="g-tr">Giriş ve Google kullanıcı verisi</h2>
+      <p>Google ile giriş yapmayı seçerseniz uygulama, yalnızca hesabınızı oluşturmak ve korumak ile Premium erişiminizi yönetmek için temel Google hesap bilgilerinizi (ör. e-posta adresiniz) alır. Bu veri satılmaz, reklam amacıyla kullanılmaz ve giriş ile satın alma hizmetlerini yürütmek için gereken servis sağlayıcılar dışında üçüncü taraflarla paylaşılmaz. Ayrıntılar <a href="privacy.html#tr">Gizlilik Politikası</a>’ndadır.</p>
+    </section>
+
+    <section class="block" aria-labelledby="d-tr">
+      <h2 id="d-tr">Yayın durumu</h2>
+      <div class="soon">Uygulama Apple App Store ve Google Play’de yayın için hazırlanmaktadır. Uygulama yayınlandığında mağaza bağlantıları buraya eklenecektir.</div>
+    </section>
+
+    <section class="block" aria-labelledby="c-tr">
+      <h2 id="c-tr">İletişim ve destek</h2>
+      <p>Geliştirici: <strong>Berke Kılçık</strong> · Marka: <strong>PIOVEO</strong><br>Destek: <a href="mailto:berkekilcik277@gmail.com">berkekilcik277@gmail.com</a></p>
+    </section>
+  </div>
+  </main>
+
+  <footer>
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy Policy / Gizlilik Politikası</a>
+      <a href="delete-account.html">Account Deletion / Hesap Silme</a>
+      <a href="mailto:berkekilcik277@gmail.com">Support / Destek</a>
+    </nav>
+    <div>© 2026 PIOVEO · Berke Kılçık. PDF Editor &amp; File Converter.</div>
+  </footer>
+</div>
+
+<script>
+(function () {
+  // Language is chosen from the URL hash or the browser language. Nothing is stored (no cookies, no storage).
+  function pick() {
+    var h = (location.hash || '').replace('#', '');
+    if (h === 'tr' || h === 'en') return h;
+    var nav = (navigator.language || 'en').toLowerCase();
+    return nav.indexOf('tr') === 0 ? 'tr' : 'en';
+  }
+  function apply() {
+    var l = pick();
+    document.body.setAttribute('data-lang', l);
+    document.documentElement.setAttribute('lang', l);
+    document.title = 'PDF Editor & File Converter — PIOVEO';
+    var links = document.querySelectorAll('.lang a');
+    for (var i = 0; i < links.length; i++) {
+      links[i].setAttribute('aria-current', links[i].getAttribute('data-l') === l ? 'true' : 'false');
+    }
+  }
+  window.addEventListener('hashchange', apply);
+  apply();
+})();
+</script>
+</body>
+</html>
